@@ -83,7 +83,7 @@ Before week 1 everything was running normally, so each importer has normal shipm
 
 ### Extra oil goes into the importer's reserve
 
-If more oil arrives than a country needs that week, the rest is added to its reserve. It can be released in a later week, under the same `max_release` limit as the rest of the reserve.
+If more oil arrives than a country needs that week, the rest is added to its reserve. It can be released in a later week, under the same `max_release_mbd` limit as the rest of the reserve.
 
 - **What this leaves out:** the difference between government reserves and the tanks companies use day to day.
 
