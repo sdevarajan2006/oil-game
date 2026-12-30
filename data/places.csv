@@ -1,4 +1,4 @@
-name,type,supply,bypass,capacity,demand,reserves,max_release,notes
+name,type,supply_mbd,bypass,capacity_mbd,demand_mbd,reserves_mb,max_release_mbd,notes
 Saudi Arabia,producer,5.43,Yanbu,,,,,Inside the Gulf. Normal flow 5.43 million barrels/day through Hormuz (IEA 2025: https://www.iea.org/about/oil-security-and-emergency-response/strait-of-hormuz). Can bypass Hormuz by pipeline to Yanbu.
 Iraq,producer,3.32,,,,,,Inside the Gulf. Normal flow 3.32 million barrels/day through Hormuz (IEA 2025: https://www.iea.org/about/oil-security-and-emergency-response/strait-of-hormuz). Assumption: no way around Hormuz in version 1.
 UAE,producer,2.02,Fujairah,,,,,Inside the Gulf. Normal flow 2.02 million barrels/day through Hormuz (IEA 2025: https://www.iea.org/about/oil-security-and-emergency-response/strait-of-hormuz). Can bypass Hormuz by pipeline to Fujairah.
