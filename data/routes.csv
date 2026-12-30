@@ -1,0 +1,37 @@
+origin,destination,weeks,extra_usd_per_barrel,product,notes
+Hormuz,China,3,0,crude,"Travel time: half of a published 46-day round trip from the Gulf, rounded to weeks (https://www.hellenicshippingnews.com/ramble-on-who-pays-the-freight/)."
+Hormuz,India,1,0,crude,Travel time: estimate.
+Hormuz,South Korea,3,0,crude,Travel time: estimate.
+Hormuz,Japan,3,0,crude,Travel time: estimate.
+Hormuz,Europe,3,0,crude,Travel time: estimate.
+Hormuz,Rest of Asia,2,0,crude,Travel time: estimate.
+Yanbu,China,4,0,crude,Travel time: estimate.
+Yanbu,India,2,0,crude,Travel time: estimate.
+Yanbu,South Korea,4,0,crude,Travel time: estimate.
+Yanbu,Japan,4,0,crude,Travel time: estimate.
+Yanbu,Europe,2,0,crude,Travel time: estimate.
+Yanbu,Rest of Asia,3,0,crude,Travel time: estimate.
+Fujairah,China,3,0,crude,Travel time: estimate.
+Fujairah,India,1,0,crude,Travel time: estimate.
+Fujairah,South Korea,3,0,crude,Travel time: estimate.
+Fujairah,Japan,3,0,crude,Travel time: estimate.
+Fujairah,Europe,3,0,crude,Travel time: estimate.
+Fujairah,Rest of Asia,2,0,crude,Travel time: estimate.
+US Gulf Coast,China,7,4,crude,Travel time: estimate. Extra cost: assumption.
+US Gulf Coast,India,6,4,crude,Travel time: estimate. Extra cost: assumption.
+US Gulf Coast,South Korea,7,4,crude,Travel time: estimate. Extra cost: assumption.
+US Gulf Coast,Japan,7,4,crude,Travel time: estimate. Extra cost: assumption.
+US Gulf Coast,Europe,3,4,crude,Travel time: estimate. Extra cost: assumption.
+US Gulf Coast,Rest of Asia,7,4,crude,Travel time: estimate. Extra cost: assumption.
+West Africa,China,5,4,crude,"Travel time: half of a published 76-day round trip, rounded to weeks (https://www.hellenicshippingnews.com/ramble-on-who-pays-the-freight/). Extra cost: assumption."
+West Africa,India,4,4,crude,Travel time: estimate. Extra cost: assumption.
+West Africa,South Korea,5,4,crude,Travel time: estimate. Extra cost: assumption.
+West Africa,Japan,6,4,crude,Travel time: estimate. Extra cost: assumption.
+West Africa,Europe,2,4,crude,Travel time: estimate. Extra cost: assumption.
+West Africa,Rest of Asia,5,4,crude,Travel time: estimate. Extra cost: assumption.
+Brazil,China,6,4,crude,Travel time: estimate. Extra cost: assumption.
+Brazil,India,5,4,crude,Travel time: estimate. Extra cost: assumption.
+Brazil,South Korea,6,4,crude,Travel time: estimate. Extra cost: assumption.
+Brazil,Japan,6,4,crude,Travel time: estimate. Extra cost: assumption.
+Brazil,Europe,3,4,crude,Travel time: estimate. Extra cost: assumption.
+Brazil,Rest of Asia,6,4,crude,Travel time: estimate. Extra cost: assumption.

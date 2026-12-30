@@ -75,6 +75,12 @@ Yanbu and Fujairah keep their full capacity whatever happens to the strait. Oil 
 
 - **What this leaves out:** pipeline fees and travel time, and attacks on the ports. Fujairah was hit by drones in 2026.
 
+### Getting oil from a Gulf producer to Hormuz is instant and free
+
+The only travel time in the game is `weeks` in `routes.csv`, which runs from the origin (such as Hormuz or Yanbu) to the importer. Sailing from a Gulf port to the strait takes no time and costs nothing.
+
+- **What this leaves out:** up to a few days of sailing inside the Gulf, which differs by producer.
+
 ### The game starts with ships already at sea
 
 Before week 1 everything was running normally, so each importer has normal shipments due to arrive during its first weeks. The number of weeks covered equals its travel time from the Gulf.
