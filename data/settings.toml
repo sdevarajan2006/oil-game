@@ -1,0 +1,57 @@
+# Settings for the oil game. Change a number here to try a different game.
+# Text after a "#" is a note for people. Python ignores it.
+# The reasons behind these choices are in ASSUMPTIONS.md.
+
+weeks = 12  # length of the game
+
+
+# ---------- The Strait of Hormuz ----------
+
+[strait]
+start = "open"  # status in week 1: "open", "half_open" or "closed"
+
+# Share of the strait's normal capacity that can pass (1.0 = 100%).
+# The capacity itself is in places.csv.
+[strait.flow]
+open = 1.0
+half_open = 0.5
+closed = 0.0
+
+# Chance of each status next week, given this week's status.
+# The three numbers in each group must add up to 1.
+
+[strait.odds.open]  # if the strait is open this week
+open = 0.85
+half_open = 0.0
+closed = 0.15
+
+[strait.odds.half_open]  # if it is half open this week
+open = 0.33
+half_open = 0.57
+closed = 0.10
+
+[strait.odds.closed]  # if it is closed this week
+open = 0.0
+half_open = 0.15
+closed = 0.85
+
+
+# ---------- Prices, all in US dollars per barrel ----------
+
+[oil]
+price_usd_per_barrel = 70
+
+# Shipping cost per barrel = base + per_week * weeks at sea.
+# Example: a 3-week trip costs 1 + 4 * 3 = 13 dollars per barrel.
+[shipping]
+base_usd_per_barrel = 1
+per_week_usd_per_barrel = 4
+
+# Cost of each barrel an importer needs but does not get.
+# Example: if an importer needs 10 million barrels this week and is short
+# by 3 million, the first 1 million cost 130 each and the other 2 million
+# cost 250 each.
+[shortage]
+small_share_of_demand = 0.10     # the cheaper cost covers this share of weekly demand
+small_usd_per_barrel = 130       # shortage up to that share
+large_usd_per_barrel = 250       # shortage beyond that share
